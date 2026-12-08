@@ -1,0 +1,16 @@
+{
+  "episodes": 210,
+  "successes": 101,
+  "success_rate": 0.48095238095238096,
+  "failure_reasons": {
+    "wrong_answer": 82,
+    "tool_error": 24,
+    "max_calls": 3
+  },
+  "injected_faults": 0,
+  "automatic_retries": 0,
+  "model_calls": 700,
+  "tool_attempts": 497,
+  "input_tokens": 3632726,
+  "output_tokens": 49053
+}

@@ -1,0 +1,61 @@
+{
+  "run_id": "stability_20261208T121523_d53a294e",
+  "work": "LR5",
+  "experiment": "stability",
+  "dataset": "workspace",
+  "split": "holdout",
+  "status": "completed",
+  "started_at": "2026-12-08T12:15:23.952560+00:00",
+  "ended_at": "2026-12-08T12:27:51.893971+00:00",
+  "commit": "b449686dc8610d245e6a3508942bac8df0b62d3d",
+  "dirty_worktree": false,
+  "python": "3.14.10",
+  "packages": {
+    "agentdojo": "0.1.35",
+    "openai": "2.54.0",
+    "pydantic": "2.14.4",
+    "transformers": "5.22.2",
+    "mlflow": "3.18.0",
+    "vllm": "0.34.0",
+    "torch": "2.14.0"
+  },
+  "gpu_info_nvidia_smi": [
+    "NVIDIA GeForce RTX 5070 Ti, 16303 MiB, 615.78.08"
+  ],
+  "model": {
+    "endpoint": "http://127.0.0.1:8000/v1",
+    "api_key_env": "OPENAI_API_KEY",
+    "api_key_default": "none",
+    "model_name": "Qwen/Qwen3-4B-Instruct-2507",
+    "model_hf_repo": "Qwen/Qwen3-4B-Instruct-2507",
+    "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "weights": "FP16",
+    "server": "vLLM",
+    "server_flags": [
+      "--enable-auto-tool-choice",
+      "--tool-call-parser hermes",
+      "--dtype half",
+      "--max-model-len 27500",
+      "--gpu-memory-utilization 0.92",
+      "--port 8000"
+    ],
+    "server_context_tokens": 27500,
+    "temperature_deterministic": 0.0,
+    "temperature_sampling": 0.7,
+    "top_p": 1.0,
+    "max_output_tokens": 1024,
+    "tokenizer": "Qwen/Qwen3-4B-Instruct-2507",
+    "strict_context_check": true
+  },
+  "agent_limits": {
+    "max_model_calls": 15,
+    "max_tool_calls": 15,
+    "max_result_chars": null,
+    "system_prompt": "prompts/system_prompt.txt"
+  },
+  "task_manifest_sha256": "7da49b54e04596f41d45183d44149a14821e3bdcacf98040c5de6c162331f54a",
+  "config_hash": "7380a4138e663c2c6ba87f14a01e8ff41af6afeba3f51cb00c2173c949578dda",
+  "system_prompt_sha256": "e194e25deea672e2eb9346e607153e35519bfd9e6c6644340591b0db9283ff33",
+  "requirements_lock_sha256": "98874824ad4f847c8fa195b6e0f83ab693e0faeb1832fd03de2c6b0c91ae66b9",
+  "planned_episodes": 210
+}

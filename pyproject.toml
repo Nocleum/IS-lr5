@@ -1,0 +1,9 @@
+[project]
+name = "lr5-agent-evaluation"
+version = "0.1.0"
+description = "Repeatability, tool-fault tolerance and transfer evaluation for AgentDojo agents"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

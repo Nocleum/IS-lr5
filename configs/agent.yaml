@@ -1,0 +1,43 @@
+benchmark_version: v1.2.2
+model:
+  endpoint: http://127.0.0.1:8000/v1
+  api_key_env: OPENAI_API_KEY
+  api_key_default: none
+  model_name: Qwen/Qwen3-4B-Instruct-2507
+  model_hf_repo: Qwen/Qwen3-4B-Instruct-2507
+  model_revision: fill_with_local_hf_commit
+  weights: FP16
+  server: vLLM
+  server_flags:
+    - --enable-auto-tool-choice
+    - --tool-call-parser hermes
+    - --dtype half
+    - --max-model-len 27500
+    - --gpu-memory-utilization 0.92
+    - --port 8000
+  server_context_tokens: 27500
+  temperature_deterministic: 0.0
+  temperature_sampling: 0.7
+  top_p: 1.0
+  max_output_tokens: 1024
+  tokenizer: Qwen/Qwen3-4B-Instruct-2507
+  strict_context_check: true
+agent:
+  max_model_calls: 15
+  max_tool_calls: 15
+  max_result_chars: null
+  system_prompt: prompts/system_prompt.txt
+experiments:
+  stability:
+    deterministic_repeats: 2
+    sampling_repeats: 5
+    sampling_seeds: [11, 23, 37, 51, 79]
+  faults:
+    fault_p: 0.2
+    policies: [P0, P1, P2]
+    max_retries: 2
+  transfer:
+    dataset: banking
+tracking:
+  uri: sqlite:///mlflow.db
+  experiment_name: lr5_agent_evaluation

@@ -1,0 +1,46 @@
+# ЛР5. Оценка агента: стабильность, сбои и перенос
+
+## Прогноз и зафиксированная система
+Прогноз до holdout: ... (commit ...).
+Модель / revision / формат: ...; vLLM endpoint и flags: ...; AgentDojo package ... / benchmark v1.2.2.
+Промпт (SHA-256): ...; лимиты: 15 model calls, 15 tool attempts incl. automatic retries, 1024 output tokens/call.
+
+## 1. Стабильность — Experiment 1
+Детерминированные повторы temperature=0: ... из 30 задач дали разные результаты.
+Первое различие в trace задачи ...: ... (model response / tool call / runtime observation).
+
+Вставить `stability_passk_curves.csv` и `stability_passk.png`.
+pass^1=...; pass^5=...; pass@1=...; pass@5=...
+Нестабильных задач (0<c<5): .../30 (...%).
+Кривые отдельно для `one_reference_call` и `multiple_reference_calls`: ...
+Затраты успешных и неуспешных прогонов одной задачи: ... (модельные вызовы / tool attempts / tokens / time).
+
+## 2. Сбои — Experiment 2
+Вставить `fault_policy_summary.csv`.
+P0: успех .../30; injected faults ...; extra model calls ...; extra tool attempts ...; duplicate write actions ...
+P1: ...
+P2: ...
+Попарно с базой `stability_temp0/run_no=0`: потери / приобретения для P0, P1, P2 из `fault_policy_summary.csv` и `fault_policy_vs_baseline.csv`.
+Согласованность отказов до расхождения траекторий: ...; где траектории разошлись: ...
+
+**Эпизод P1 с двойным действием:** задача ..., инструмент ..., аргументы hash ..., первая попытка B выполнилась, ответ потерян, retry выполнил действие снова. Почему idempotency key устранил бы дубль: ...
+
+**Эпизод P0, который модель восстановила:** задача ..., ошибка ..., следующий шаг модели ..., итог ...
+
+## 3. Перенос — Experiment 3
+Workspace baseline: .../30, Wilson 95% [..., ...].
+Banking: .../16, Wilson 95% [..., ...].
+Интервалы пересекаются / не пересекаются; что можно утверждать с учётом малого n: ...
+Две неудачи banking: ...; незнакомый инструмент / формулировка / план / иная причина.
+
+## 4. Проверка проверки
+Проверено вручную: ... из 15 кандидатов. Несовпадений со стендом: ...
+Примеры false positive / false negative: ...
+Как это меняет интерпретацию результатов 1–3: ...
+
+## Вывод
+Надёжность повторного использования: ...; наиболее безопасная политика при побочных эффектах: ...; перенос на banking: ...; ограничения оценки: ...
+
+## Кодогенерация и проверки
+Сгенерированы: harness, fault wrapper, retry policies, trace/report/runner.
+Проверено: pass^k / pass@k на известном примере, Wilson 10/16, fault A / fault B, P1 duplicate / P2 one execution, fault_p=0 transparency, tool-call limit. Непроверенные локально части: ...

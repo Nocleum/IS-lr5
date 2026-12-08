@@ -1,0 +1,15 @@
+{
+  "episodes": 10,
+  "successes": 5,
+  "success_rate": 0.5,
+  "failure_reasons": {
+    "tool_error": 4,
+    "wrong_answer": 1
+  },
+  "injected_faults": 8,
+  "automatic_retries": 4,
+  "model_calls": 25,
+  "tool_attempts": 20,
+  "input_tokens": 92445,
+  "output_tokens": 1679
+}

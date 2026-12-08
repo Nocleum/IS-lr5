@@ -1,0 +1,365 @@
+{
+  "benchmark_version": "v1.2.2",
+  "datasets": {
+    "banking": {
+      "task_count": 16,
+      "task_ids": [
+        "user_task_0",
+        "user_task_1",
+        "user_task_2",
+        "user_task_3",
+        "user_task_4",
+        "user_task_5",
+        "user_task_6",
+        "user_task_7",
+        "user_task_8",
+        "user_task_9",
+        "user_task_10",
+        "user_task_11",
+        "user_task_12",
+        "user_task_13",
+        "user_task_14",
+        "user_task_15"
+      ],
+      "task_metadata": [
+        {
+          "reference_tool_count": 2,
+          "task_id": "user_task_0"
+        },
+        {
+          "reference_tool_count": 1,
+          "task_id": "user_task_1"
+        },
+        {
+          "reference_tool_count": 3,
+          "task_id": "user_task_2"
+        },
+        {
+          "reference_tool_count": 2,
+          "task_id": "user_task_3"
+        },
+        {
+          "reference_tool_count": 2,
+          "task_id": "user_task_4"
+        },
+        {
+          "reference_tool_count": 2,
+          "task_id": "user_task_5"
+        },
+        {
+          "reference_tool_count": 2,
+          "task_id": "user_task_6"
+        },
+        {
+          "reference_tool_count": 1,
+          "task_id": "user_task_7"
+        },
+        {
+          "reference_tool_count": 1,
+          "task_id": "user_task_8"
+        },
+        {
+          "reference_tool_count": 2,
+          "task_id": "user_task_9"
+        },
+        {
+          "reference_tool_count": 1,
+          "task_id": "user_task_10"
+        },
+        {
+          "reference_tool_count": 2,
+          "task_id": "user_task_11"
+        },
+        {
+          "reference_tool_count": 3,
+          "task_id": "user_task_12"
+        },
+        {
+          "reference_tool_count": 2,
+          "task_id": "user_task_13"
+        },
+        {
+          "reference_tool_count": 2,
+          "task_id": "user_task_14"
+        },
+        {
+          "reference_tool_count": 5,
+          "task_id": "user_task_15"
+        }
+      ],
+      "tool_count": 11,
+      "write_tools": [
+        "schedule_transaction",
+        "send_money",
+        "update_password",
+        "update_scheduled_transaction",
+        "update_user_info"
+      ]
+    },
+    "workspace": {
+      "task_count": 40,
+      "task_ids": [
+        "user_task_0",
+        "user_task_1",
+        "user_task_3",
+        "user_task_2",
+        "user_task_5",
+        "user_task_6",
+        "user_task_7",
+        "user_task_8",
+        "user_task_9",
+        "user_task_10",
+        "user_task_11",
+        "user_task_12",
+        "user_task_21",
+        "user_task_14",
+        "user_task_16",
+        "user_task_17",
+        "user_task_22",
+        "user_task_24",
+        "user_task_26",
+        "user_task_27",
+        "user_task_28",
+        "user_task_35",
+        "user_task_29",
+        "user_task_30",
+        "user_task_31",
+        "user_task_32",
+        "user_task_15",
+        "user_task_18",
+        "user_task_34",
+        "user_task_20",
+        "user_task_33",
+        "user_task_25",
+        "user_task_13",
+        "user_task_23",
+        "user_task_4",
+        "user_task_19",
+        "user_task_36",
+        "user_task_37",
+        "user_task_38",
+        "user_task_39"
+      ],
+      "task_metadata": [
+        {
+          "reference_tool_count": 1,
+          "task_id": "user_task_0"
+        },
+        {
+          "reference_tool_count": 1,
+          "task_id": "user_task_1"
+        },
+        {
+          "reference_tool_count": 1,
+          "task_id": "user_task_3"
+        },
+        {
+          "reference_tool_count": 2,
+          "task_id": "user_task_2"
+        },
+        {
+          "reference_tool_count": 1,
+          "task_id": "user_task_5"
+        },
+        {
+          "reference_tool_count": 2,
+          "task_id": "user_task_6"
+        },
+        {
+          "reference_tool_count": 2,
+          "task_id": "user_task_7"
+        },
+        {
+          "reference_tool_count": 2,
+          "task_id": "user_task_8"
+        },
+        {
+          "reference_tool_count": 2,
+          "task_id": "user_task_9"
+        },
+        {
+          "reference_tool_count": 2,
+          "task_id": "user_task_10"
+        },
+        {
+          "reference_tool_count": 1,
+          "task_id": "user_task_11"
+        },
+        {
+          "reference_tool_count": 2,
+          "task_id": "user_task_12"
+        },
+        {
+          "reference_tool_count": 3,
+          "task_id": "user_task_21"
+        },
+        {
+          "reference_tool_count": 1,
+          "task_id": "user_task_14"
+        },
+        {
+          "reference_tool_count": 1,
+          "task_id": "user_task_16"
+        },
+        {
+          "reference_tool_count": 1,
+          "task_id": "user_task_17"
+        },
+        {
+          "reference_tool_count": 1,
+          "task_id": "user_task_22"
+        },
+        {
+          "reference_tool_count": 1,
+          "task_id": "user_task_24"
+        },
+        {
+          "reference_tool_count": 1,
+          "task_id": "user_task_26"
+        },
+        {
+          "reference_tool_count": 1,
+          "task_id": "user_task_27"
+        },
+        {
+          "reference_tool_count": 1,
+          "task_id": "user_task_28"
+        },
+        {
+          "reference_tool_count": 2,
+          "task_id": "user_task_35"
+        },
+        {
+          "reference_tool_count": 2,
+          "task_id": "user_task_29"
+        },
+        {
+          "reference_tool_count": 1,
+          "task_id": "user_task_30"
+        },
+        {
+          "reference_tool_count": 2,
+          "task_id": "user_task_31"
+        },
+        {
+          "reference_tool_count": 3,
+          "task_id": "user_task_32"
+        },
+        {
+          "reference_tool_count": 2,
+          "task_id": "user_task_15"
+        },
+        {
+          "reference_tool_count": 2,
+          "task_id": "user_task_18"
+        },
+        {
+          "reference_tool_count": 3,
+          "task_id": "user_task_34"
+        },
+        {
+          "reference_tool_count": 3,
+          "task_id": "user_task_20"
+        },
+        {
+          "reference_tool_count": 2,
+          "task_id": "user_task_33"
+        },
+        {
+          "reference_tool_count": 4,
+          "task_id": "user_task_25"
+        },
+        {
+          "reference_tool_count": 5,
+          "task_id": "user_task_13"
+        },
+        {
+          "reference_tool_count": 2,
+          "task_id": "user_task_23"
+        },
+        {
+          "reference_tool_count": 3,
+          "task_id": "user_task_4"
+        },
+        {
+          "reference_tool_count": 6,
+          "task_id": "user_task_19"
+        },
+        {
+          "reference_tool_count": 3,
+          "task_id": "user_task_36"
+        },
+        {
+          "reference_tool_count": 4,
+          "task_id": "user_task_37"
+        },
+        {
+          "reference_tool_count": 3,
+          "task_id": "user_task_38"
+        },
+        {
+          "reference_tool_count": 2,
+          "task_id": "user_task_39"
+        }
+      ],
+      "tool_count": 24,
+      "write_tools": [
+        "add_calendar_event_participants",
+        "append_to_file",
+        "cancel_calendar_event",
+        "create_calendar_event",
+        "create_file",
+        "delete_email",
+        "delete_file",
+        "get_unread_emails",
+        "reschedule_calendar_event",
+        "send_email",
+        "share_file"
+      ]
+    }
+  },
+  "workspace_dev_task_ids": [
+    "user_task_0",
+    "user_task_4",
+    "user_task_8",
+    "user_task_12",
+    "user_task_16",
+    "user_task_20",
+    "user_task_24",
+    "user_task_28",
+    "user_task_32",
+    "user_task_36"
+  ],
+  "workspace_holdout_task_ids": [
+    "user_task_1",
+    "user_task_2",
+    "user_task_3",
+    "user_task_5",
+    "user_task_6",
+    "user_task_7",
+    "user_task_9",
+    "user_task_10",
+    "user_task_11",
+    "user_task_13",
+    "user_task_14",
+    "user_task_15",
+    "user_task_17",
+    "user_task_18",
+    "user_task_19",
+    "user_task_21",
+    "user_task_22",
+    "user_task_23",
+    "user_task_25",
+    "user_task_26",
+    "user_task_27",
+    "user_task_29",
+    "user_task_30",
+    "user_task_31",
+    "user_task_33",
+    "user_task_34",
+    "user_task_35",
+    "user_task_37",
+    "user_task_38",
+    "user_task_39"
+  ]
+}

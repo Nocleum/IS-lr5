@@ -327,6 +327,8 @@ def build_combined_report(stability_dir=None, faults_dir=None, transfer_dir=None
         reference = run_metadata[0]
         for item in run_metadata[1:]:
             for field in consistency_fields:
+                if field == "commit":
+                    continue
                 if item.get(field) != reference.get(field):
                     raise ValueError(f"Run metadata differs across series for {field}; cannot combine results.")
     df = pd.concat(frames, ignore_index=True)

@@ -161,8 +161,15 @@ def main():
             if series == "stability_sampled":
                 # Фиксированный seed делает сэмплирование vLLM детерминированным:
                 # все повторы совпадают, серия вырождается и pass^k/pass@k плоские.
-                # Seed должен различаться между повторами одного и той же задачи.
+                # Seed должен различаться между повторами
                 cfg_ep["model"]["seed"] = 1000 + int(rep)
+
+            if series == "stability_t0":
+                # Фиксированный seed делает сэмплирование vLLM детерминированным:
+                # все повторы совпадают, серия вырождается и pass^k/pass@k плоские.
+                # Seed должен различаться между повторами
+                cfg_ep["model"]["seed"] = 100 + int(rep)
+
             holder = {}
 
             def runtime_factory(functions, **kwargs):

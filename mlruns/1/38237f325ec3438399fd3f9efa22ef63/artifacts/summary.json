@@ -1,0 +1,91 @@
+{
+  "episodes": 316,
+  "groups": {
+    "workspace/stability_t0/P0": {
+      "tasks": 30,
+      "successes": 12,
+      "success_rate": 0.4,
+      "wilson_95": [
+        0.24590394326083403,
+        0.5767994750172616
+      ]
+    },
+    "workspace/stability_sampled/P0": {
+      "tasks": 30,
+      "successes": 10,
+      "success_rate": 0.3333333333333333,
+      "wilson_95": [
+        0.19230295526846194,
+        0.5122027418616973
+      ],
+      "pass_curves": [
+        {
+          "k": 1,
+          "pass^k": 0.3333333333333333,
+          "pass@k": 0.3333333333333333,
+          "tasks": 30
+        },
+        {
+          "k": 2,
+          "pass^k": 0.3333333333333333,
+          "pass@k": 0.3333333333333333,
+          "tasks": 30
+        },
+        {
+          "k": 3,
+          "pass^k": 0.3333333333333333,
+          "pass@k": 0.3333333333333333,
+          "tasks": 30
+        },
+        {
+          "k": 4,
+          "pass^k": 0.3333333333333333,
+          "pass@k": 0.3333333333333333,
+          "tasks": 30
+        },
+        {
+          "k": 5,
+          "pass^k": 0.3333333333333333,
+          "pass@k": 0.3333333333333333,
+          "tasks": 30
+        }
+      ]
+    },
+    "workspace/faults/P0": {
+      "tasks": 30,
+      "successes": 12,
+      "success_rate": 0.4,
+      "wilson_95": [
+        0.24590394326083403,
+        0.5767994750172616
+      ]
+    },
+    "workspace/faults/P1": {
+      "tasks": 30,
+      "successes": 13,
+      "success_rate": 0.43333333333333335,
+      "wilson_95": [
+        0.2737723743061511,
+        0.6080299045459127
+      ]
+    },
+    "workspace/faults/P2": {
+      "tasks": 30,
+      "successes": 13,
+      "success_rate": 0.43333333333333335,
+      "wilson_95": [
+        0.2737723743061511,
+        0.6080299045459127
+      ]
+    },
+    "banking/banking_transfer/P0": {
+      "tasks": 16,
+      "successes": 9,
+      "success_rate": 0.5625,
+      "wilson_95": [
+        0.33178195606776517,
+        0.7690163666481448
+      ]
+    }
+  }
+}

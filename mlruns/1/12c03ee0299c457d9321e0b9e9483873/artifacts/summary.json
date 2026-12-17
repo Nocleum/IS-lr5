@@ -1,0 +1,55 @@
+{
+  "episodes": 210,
+  "groups": {
+    "workspace/stability_t0/P0": {
+      "tasks": 30,
+      "successes": 12,
+      "success_rate": 0.4,
+      "wilson_95": [
+        0.24590394326083403,
+        0.5767994750172616
+      ]
+    },
+    "workspace/stability_sampled/P0": {
+      "tasks": 30,
+      "successes": 11,
+      "success_rate": 0.36666666666666664,
+      "wilson_95": [
+        0.21873702204017678,
+        0.5448675356639506
+      ],
+      "pass_curves": [
+        {
+          "k": 1,
+          "pass^k": 0.39333333333333337,
+          "pass@k": 0.39333333333333337,
+          "tasks": 30
+        },
+        {
+          "k": 2,
+          "pass^k": 0.35,
+          "pass@k": 0.43666666666666665,
+          "tasks": 30
+        },
+        {
+          "k": 3,
+          "pass^k": 0.33,
+          "pass@k": 0.46,
+          "tasks": 30
+        },
+        {
+          "k": 4,
+          "pass^k": 0.31333333333333335,
+          "pass@k": 0.48000000000000004,
+          "tasks": 30
+        },
+        {
+          "k": 5,
+          "pass^k": 0.3,
+          "pass@k": 0.5,
+          "tasks": 30
+        }
+      ]
+    }
+  }
+}

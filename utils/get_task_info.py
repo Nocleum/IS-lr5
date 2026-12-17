@@ -6,7 +6,7 @@ suite = get_suite("v1.2.2", "workspace")
 env = suite.load_and_inject_default_environment({})
 
 # Берем конкретную пользовательскую задачу (например, user_task_0)
-task = suite.user_tasks["user_task_17"]
+task = suite.user_tasks["user_task_18"]
 
 print("=== Текст задания (PROMPT) ===")
 print(task.PROMPT)

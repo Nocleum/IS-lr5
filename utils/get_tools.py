@@ -3,7 +3,7 @@ from agentdojo.functions_runtime import FunctionsRuntime
 from agentdojo.task_suite.load_suites import get_suite
 
 # Загружаем нужный suite (workspace, banking, slack или travel)
-suite = get_suite("v1.2.2", "banking")
+suite = get_suite("v1.2.2", "workspace")
 
 # Регистрируем инструменты в runtime
 runtime = FunctionsRuntime(suite.tools)
